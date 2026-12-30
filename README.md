@@ -1,6 +1,6 @@
 # Alvaro Jesús Negrette Buelvas
  
-**INGENIERÍA ELECTRÓNICA**
+**INGENIERÍA ELECTRÓNICA.**
 
 Egresado en proceso de grado de la Universidad Pontificia Bolivariana (UPB), seccional Montería, Colombia.
 Este es mi espacio para documentar proyectos personales de carácter técnico especializado en ingeniería Electronica.
