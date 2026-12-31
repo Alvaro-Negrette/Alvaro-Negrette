@@ -16,7 +16,7 @@ Este es mi espacio para documentar proyectos personales de carácter técnico es
  
 | Proyecto | Área | Herramientas | Estado | Enlace |
 |---|---|---|---|---|
-| Simulación de un panel solar y su eficiencia en Montería | Energía solar | Python | Terminado | Ver guia |
+| Sistema fotovoltaico residencial en monteria | Energía solar | Python | Terminado | [Ver guia](https://github.com/Alvaro-Negrette/Sistema-solar-residencial-en-Monter-a) |
 | Instalación de un sistema de recepción satelital | Telecomunicaciones | Antena y receptor satelital | Terminado | Ver guia |
 | Dimensionamiento solar de una casa en Montería, con presupuesto | Energía solar | Python, Excel, PVGIS | En desarrollo | Ver guia |
 | Filtrado de señal ECG y cálculo de frecuencia cardíaca | Biomédica | Python, PhysioNet | Planeado | Ver guia |
